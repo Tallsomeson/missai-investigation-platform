@@ -47,7 +47,7 @@ const InvestigationPage: React.FC = () => {
         <div className="rounded-2xl p-12 text-center space-y-4" style={{ background: "#1A3A2A", border: "1px solid #2A4A35" }}>
           <p className="text-xl" style={{ color: "#F5F0E8" }}>No active investigation</p>
           <p style={{ color: "#D4CFC8" }}>Start by reporting a missing person.</p>
-          <Link to="/auth/signup" className="inline-block px-6 py-3 rounded-xl font-semibold text-sm" style={{ background: "#E8C547", color: "#0F1A14" }}>
+          <Link to="/app/report-case" className="inline-block px-6 py-3 rounded-xl font-semibold text-sm" style={{ background: "#E8C547", color: "#0F1A14" }}>
             Report Missing Person
           </Link>
         </div>

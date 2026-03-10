@@ -6,8 +6,15 @@ import backend from "~backend/client";
 import { Eye, EyeOff, Loader2 } from "lucide-react";
 
 const SignInPage: React.FC = () => {
-  const { login } = useAuth();
+  const { login, isAuthenticated } = useAuth();
   const navigate = useNavigate();
+
+  useEffect(() => {
+    if (isAuthenticated) {
+      navigate("/app/dashboard");
+    }
+  }, [isAuthenticated, navigate]);
+
   const { toast } = useToast();
   const [email, setEmail] = useState("");
   const [loading, setLoading] = useState(false);

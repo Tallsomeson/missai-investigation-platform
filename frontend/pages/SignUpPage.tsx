@@ -17,8 +17,15 @@ const ROLES = [
 const AGENT_NAMES = ["Tracker", "Vision", "Linguist", "Web Crawler", "Pattern Recognition", "Intelligence", "Verification"];
 
 const SignUpPage: React.FC = () => {
-  const { login } = useAuth();
+  const { login, isAuthenticated } = useAuth();
   const navigate = useNavigate();
+
+  useEffect(() => {
+    if (isAuthenticated) {
+      navigate("/app/dashboard");
+    }
+  }, [isAuthenticated, navigate]);
+
   const { toast } = useToast();
   const [step, setStep] = useState<Step>(1);
   const [role, setRole] = useState<Role>("family");

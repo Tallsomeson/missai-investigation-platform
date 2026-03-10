@@ -130,6 +130,81 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       )}
 
       <main>{children}</main>
+
+      <footer className="py-20 px-6 mt-20" style={{ background: "#0F1A14", borderTop: "1px solid #2A4A35" }}>
+        <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12">
+          <div className="col-span-2 lg:col-span-1 space-y-6">
+            <Link to="/" className="flex items-center gap-2">
+              <div
+                className="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold"
+                style={{ background: "#E8C547", color: "#0F1A14" }}
+              >
+                M
+              </div>
+              <span
+                className="text-2xl font-bold tracking-tight"
+                style={{ fontFamily: "DM Serif Display, serif", color: "#F5F0E8" }}
+              >
+                Missai
+              </span>
+            </Link>
+            <p className="text-sm leading-relaxed" style={{ color: "#D4CFC8" }}>
+              The global investigation platform for missing persons, powered by ethical AI and blockchain transparency.
+            </p>
+          </div>
+
+          <div className="space-y-4">
+            <h4 className="font-bold uppercase tracking-wider text-xs" style={{ color: "#E8C547" }}>Platform</h4>
+            <ul className="space-y-2">
+              <li><Link to="/features" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Features</Link></li>
+              <li><Link to="/how-it-works" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>How It Works</Link></li>
+              <li><Link to="/cases" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Active Cases</Link></li>
+              <li><Link to="/blockchain" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Blockchain</Link></li>
+              <li><Link to="/pricing" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Pricing</Link></li>
+            </ul>
+          </div>
+
+          <div className="space-y-4">
+            <h4 className="font-bold uppercase tracking-wider text-xs" style={{ color: "#E8C547" }}>Company</h4>
+            <ul className="space-y-2">
+              <li><Link to="/about" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>About Us</Link></li>
+              <li><Link to="/about/story" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Our Story</Link></li>
+              <li><Link to="/about/mission" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Our Mission</Link></li>
+              <li><Link to="/success-stories" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Success Stories</Link></li>
+              <li><Link to="/open-source" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Open Source</Link></li>
+            </ul>
+          </div>
+
+          <div className="space-y-4">
+            <h4 className="font-bold uppercase tracking-wider text-xs" style={{ color: "#E8C547" }}>Resources</h4>
+            <ul className="space-y-2">
+              <li><Link to="/resources/docs" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Documentation</Link></li>
+              <li><Link to="/resources/blog" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Blog</Link></li>
+              <li><Link to="/support/help" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Help Center</Link></li>
+              <li><Link to="/partners" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Partners</Link></li>
+              <li><Link to="/get-involved" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Get Involved</Link></li>
+            </ul>
+          </div>
+
+          <div className="space-y-4">
+            <h4 className="font-bold uppercase tracking-wider text-xs" style={{ color: "#E8C547" }}>Legal</h4>
+            <ul className="space-y-2">
+              <li><Link to="/legal/privacy" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Privacy Policy</Link></li>
+              <li><Link to="/legal/terms" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Terms of Service</Link></li>
+              <li><Link to="/legal/security" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Security</Link></li>
+              <li><Link to="/legal/ethics" className="text-sm hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Ethical AI</Link></li>
+            </ul>
+          </div>
+        </div>
+        <div className="max-w-7xl mx-auto mt-20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4" style={{ borderTop: "1px solid #2A4A35" }}>
+          <p className="text-xs" style={{ color: "#D4CFC8" }}>© 2026 Missai. All rights reserved. Built as a Digital Public Good.</p>
+          <div className="flex gap-6">
+            <a href="https://github.com/missai" className="text-xs hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>GitHub</a>
+            <a href="#" className="text-xs hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Discord</a>
+            <a href="#" className="text-xs hover:text-white transition-colors" style={{ color: "#D4CFC8" }}>Twitter</a>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 };

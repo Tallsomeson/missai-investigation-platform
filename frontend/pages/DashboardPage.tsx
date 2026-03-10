@@ -71,7 +71,7 @@ const DashboardPage: React.FC = () => {
             <p style={{ color: "#D4CFC8" }}>Welcome back, {user?.name}</p>
           </div>
           <Link
-            to="/auth/signup"
+            to="/app/report-case"
             className="flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold transition-all"
             style={{ background: "#E8C547", color: "#0F1A14" }}
           >
@@ -92,7 +92,7 @@ const DashboardPage: React.FC = () => {
             <p className="text-xl" style={{ color: "#F5F0E8" }}>No cases yet</p>
             <p style={{ color: "#D4CFC8" }}>Report a missing person to activate the AI investigation pipeline.</p>
             <Link
-              to="/auth/signup"
+              to="/app/report-case"
               className="inline-block px-6 py-3 rounded-xl font-semibold text-sm"
               style={{ background: "#E8C547", color: "#0F1A14" }}
             >
